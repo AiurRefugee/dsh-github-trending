@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>GitHub 热点速播</title><link>https://aiurrefugee.github.io/dsh-github-trending/</link><description>每天用中文介绍 GitHub 热点项目。</description><language>zh-cn</language><atom:link href="https://aiurrefugee.github.io/dsh-github-trending/feed.xml" rel="self" type="application/rss+xml"/><item><title>GitHub 热点速播 · 2026-12-12</title><guid isPermaLink="false">https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-12-12-72627784ced6ef60ecd5fe1f4837048314220cbdb14d825ac8e5e6c1d789b3ae.mp3</guid><pubDate>Sat, 12 Dec 2026 09:29:40 GMT</pubDate><description>今天是2026年12月12日，本期关注 GitHub 热门榜上的 AI 代理工具，重点看看上下文控制、安全审计、聊天协作、本地推理和浏览器自动化。
+
+日榜中，Context Mode 是一个免费且完全本地运行的插件，可以把工具输出隔离在编码代理的上下文窗口之外，再通过沙盒和全文搜索按需取用，从而减少上下文占用。它支持多种主流编码代理，并且不收集遥测数据。Cloudflare 的安全审计技能也值得关注，采用多阶段审计流程，输出经过独立验证、便于机器读取的发现，适合希望把安全检查纳入代理工作流程的团队。
+
+LangBot 同时出现在日榜和周榜，它让 AI 代理直接进入聊天软件中工作，支持工作流、代理、知识库编排和插件系统，并能接入 Discord、Slack、飞书、企业微信、钉钉等常见平台。
+
+到了周榜，Magnitude 是一款开源本地推理引擎，可以将模型分散到显卡、内存和固态硬盘之间，让模型在普通 Mac、PC，甚至只有中央处理器的设备上运行。OpenCLI 则把网站变成可操作的命令行入口，还能让代理借助已登录的 Chrome 执行任务，适合网页操作和自动化场景。
+
+月榜中的 ARTEX 聚焦自主渗透测试，可以自托管、兼容不同模型，并给出有证据支撑的测试结果，适合在授权环境中开展防御性安全评估。
+
+整体来看，热门项目正在围绕上下文效率、安全检查、聊天入口、本地推理和浏览器操作持续补齐能力，AI 代理正加速形成更完整、更贴近真实工作的工具链。</description><enclosure url="https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-12-12-72627784ced6ef60ecd5fe1f4837048314220cbdb14d825ac8e5e6c1d789b3ae.mp3" length="2063220" type="audio/mpeg"/></item>
+<item><title>GitHub 热点速播 · 2026-12-10</title><guid isPermaLink="false">https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-12-10-2974d4ea0d92e32fe773b58ac71ca266cdf7724e0803aa0735ee55696ac24873.mp3</guid><pubDate>Thu, 10 Dec 2026 07:35:21 GMT</pubDate><description>今天是2026年12月10日，本期关注 GitHub 热门榜上正在走向本地化、标准化和完整工作流的 AI 工具。
+
+先看日榜，Magnitude 是一款开源推理引擎，可以把模型分布到显卡、内存和固态硬盘之间，让模型在普通 Mac、PC，甚至只有中央处理器的设备上运行，今天也同时出现在周榜。Decepticon 则定位为面向红队工作的自主黑客代理，适合关注授权安全测试和攻防自动化的开发者。
+
+来到周榜，OpenUI 正在尝试建立生成式用户界面的开放标准，让不同代理生成界面时有一个共同规范。另一个值得关注的是 Awesome Design MD，它收集并分析热门品牌设计系统的设计说明文件，把其中一份放进项目，就能引导编码代理生成风格匹配的界面。
+
+放到月榜，Last 30 Days Skill 可以跨 Reddit、X、YouTube、TikTok、Hacker News 和 Polymarket 等来源研究指定主题，再整理成有依据的摘要，适合近期信息追踪。OpenBot 则更偏向长期协作，它是一个本地优先的桌面工作区，可以运行 Codex、Claude 和 Grok，为不同代理分配独立工作区、任务队列、文件共享、浏览器控制和代理间协作能力。
+
+整体来看，热门项目正在从单纯调用模型，转向本地推理、界面规范、信息检索和长期协作，AI 工具正在形成更贴近真实工作的完整闭环。</description><enclosure url="https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-12-10-2974d4ea0d92e32fe773b58ac71ca266cdf7724e0803aa0735ee55696ac24873.mp3" length="1816692" type="audio/mpeg"/></item>
+<item><title>GitHub 热点速播 · 2026-12-09</title><guid isPermaLink="false">https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-12-09-07d2148ed71f941fdf653fac046aa8c059ca045ec84cce3a7848cc5f8ba10e52.mp3</guid><pubDate>Wed, 09 Dec 2026 03:42:10 GMT</pubDate><description>今天是2026年12月9日，本期关注 GitHub 热门榜上的本地推理、代理协作、设计规范与安全审计。今天的日榜主要是通用占位项目，缺少可核实的功能信息，因此我们把视线转向信息更完整的周榜和月榜。
+
+周榜中，Awesome Design MD 收集了热门品牌设计系统的 DESIGN.md 文件分析。把其中一份放进项目，编码代理就可以据此生成风格匹配的界面，适合希望代理理解设计语言的团队。
+
+Basalt 是面向英伟达 Blackwell 架构优化的本地推理引擎。Magnitude 则走的是另一条路线，它能把模型分布到显卡、内存和固态硬盘之间，让模型在普通 Mac、PC，甚至只有中央处理器的设备上运行。两者都反映出本地模型部署正在持续降低硬件门槛。
+
+Orca 允许用户利用自己的订阅运行一组机器人，并支持桌面、移动端和远程运行时。它适合需要并行调度多种代理工具的场景，但具体任务仍取决于用户接入的模型和运行环境。
+
+Last 30 Days Skill 同时出现在周榜和月榜，可以跨 Reddit、X、YouTube、TikTok、Hacker News、Polymarket 等来源研究指定主题，再整理成有依据的摘要，适合做近期信息追踪和资料汇总。
+
+月榜里，Claude BugHunter 是一套面向漏洞发现和外部红队工作的 Claude Code 技能包，覆盖多种核心漏洞类别，并加入企业身份与基础设施攻击矩阵。Anthropic 的代理技能公共仓库也持续受到关注，为开发者提供了可复用的 Agent Skills 资源。
+
+整体来看，这期热门项目正在围绕本地推理、代理编排、设计规范、信息检索和安全检查补齐能力，AI 工具正从单纯生成内容走向更完整的实际工作流。</description><enclosure url="https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-12-09-07d2148ed71f941fdf653fac046aa8c059ca045ec84cce3a7848cc5f8ba10e52.mp3" length="2328756" type="audio/mpeg"/></item>
+<item><title>GitHub 热点速播 · 2026-12-08</title><guid isPermaLink="false">https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-12-08-e3655f95dfbf1ce8bc77b09d738ee735c3dc5fc9a75df5cf7436110e552ff66a.mp3</guid><pubDate>Tue, 08 Dec 2026 06:06:09 GMT</pubDate><description>今天是 2026 年 12 月 8 日，本期关注 GitHub 热门榜上正在推进本地化、标准化和可编辑内容生产的 AI 工具。
+
+日榜中，ICM Architect 是一个代理技能，可以把流程、想法或问题设计成由文件夹结构组成的智能体工作区，也能重新组织现有项目目录。Strata 则继续出现在日榜，它让普通电脑也能运行较大的 AI 模型，支持 Windows、Linux 和 macOS，并适配英特尔、AMD、英伟达和苹果硬件。OpenUI 定位为生成式用户界面的开放标准，今天同时出现在日榜和周榜，适合希望规范 AI 界面生成方式的开发者。
+
+到了周榜，AutoClip 是一款本地优先的视频剪辑工具，可以把播客、访谈和课程自动剪成短视频，同时生成字幕、封面和发布文案，不需要订阅服务。Claude BugHunter 同样值得关注，它是一套面向漏洞发现和外部红队工作的技能包，覆盖多种核心漏洞类别和企业身份、基础设施攻击矩阵，近期也持续进入周榜和月榜。
+
+月榜中，Anthropic 的代理技能公共仓库继续受到关注，为开发者提供可复用的 Agent Skills 资源。
+
+整体来看，热门项目正从单纯调用模型，走向本地推理、界面规范、信息处理和可编辑内容生产，AI 工具正在更深地进入实际工作流。</description><enclosure url="https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-12-08-e3655f95dfbf1ce8bc77b09d738ee735c3dc5fc9a75df5cf7436110e552ff66a.mp3" length="1813812" type="audio/mpeg"/></item>
+<item><title>GitHub 热点速播 · 2026-12-07</title><guid isPermaLink="false">https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-12-07-60e8e8204a87e39386055e5e2b91826133986b457edc1125a4ad4ba67479a918.mp3</guid><pubDate>Mon, 07 Dec 2026 00:10:25 GMT</pubDate><description>今天是2026年12月7日，本期关注 GitHub 热门榜上正在加速本地化的 AI 工具，以及代理在界面设计、信息检索、安全审计和视频生产方面的新进展。
+
+先看日榜，Strata 降低了本地运行大模型的门槛，支持在 Windows、Linux 和 macOS 上一键安装，并适配英特尔、AMD、英伟达和苹果硬件。omlx 则专注于苹果芯片用户，它提供带连续批处理和固态硬盘缓存的推理服务，还能从系统菜单栏直接管理。OpenUI 定位为生成式用户界面的开放标准，适合希望规范 AI 如何生成界面的开发者，它今天同时出现在日榜和周榜。
+
+到了周榜，AutoClip 是一款本地优先的视频剪辑工具，可以把播客、访谈和课程自动剪成短视频，同时生成字幕、封面和发布文案，不需要订阅服务。Claude BugHunter 关注安全检查，它提供面向漏洞发现和外部红队工作的技能包，还覆盖企业身份与基础设施攻击矩阵，今天同样出现在周榜和月榜。
+
+月榜里的 FFmpeg Skill 把视频剪辑能力直接交给编码代理，支持剪切、字幕、画面重构、音量调整和平台导出，而且不需要云端服务或接口密钥。
+
+整体来看，热门项目正在从单纯调用模型，转向本地推理、规范界面、信息获取、安全审计和可编辑内容生产，AI 工具正更深地进入真实工作流。</description><enclosure url="https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-12-07-60e8e8204a87e39386055e5e2b91826133986b457edc1125a4ad4ba67479a918.mp3" length="1895028" type="audio/mpeg"/></item>
+<item><title>GitHub 热点速播 · 2026-12-06</title><guid isPermaLink="false">https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-12-06-c7b40d3286c65e23868ab51c2f183de2eeefc7f6c4de1a08ea897f448f4b773c.mp3</guid><pubDate>Sun, 06 Dec 2026 00:00:15 GMT</pubDate><description>今天是2026年12月6日，本期关注 GitHub 热门榜上正在走向本地化和实用化的 AI 工具。
+
+日榜中，Infisical 是一款开源的密钥、证书和访问控制平台，也面向 AI 代理提供安全能力，适合用于保护代理运行所需的敏感信息。Unsloth 则提供本地界面，用于运行和训练大语言模型与扩散模型，支持多种模型格式和软硬件生态；想在本地体验模型训练或推理的人可以关注。Strata 进一步降低了门槛，可让普通电脑运行大模型，并覆盖 Intel、AMD、英伟达和苹果硬件。
+
+周榜中，OpenUI 定位为生成式用户界面的开放标准，目标是为 AI 生成界面建立统一规范。Last 30 Days Skill 能跨多个社交平台、视频网站和资讯来源研究指定主题，再整理成有依据的摘要，适合做近期话题与信息追踪。AutoClip 则是一款本地优先的视频剪辑工具，可以把播客、访谈和课程自动剪成短视频，同时生成字幕、封面与发布文案，不需要订阅服务。
+
+月榜中，FFmpeg Skill 把视频剪辑能力直接交给编码代理，支持剪切、加字幕、调整构图、音量和平台导出，全程不需要云端服务或接口密钥。
+
+整体来看，这期热门项目正在围绕代理安全、界面生成、信息调研和本地视频生产补齐能力，AI 工具正越来越适合直接进入真实工作流。</description><enclosure url="https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-12-06-c7b40d3286c65e23868ab51c2f183de2eeefc7f6c4de1a08ea897f448f4b773c.mp3" length="1913460" type="audio/mpeg"/></item>
+<item><title>GitHub 热点速播 · 2026-12-05</title><guid isPermaLink="false">https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-12-05-a13d119287ab5d4da3731ccf8a0dfe2c408a46059e5a4b5cf06f87df22d6d537.mp3</guid><pubDate>Sat, 05 Dec 2026 00:54:22 GMT</pubDate><description>今天是2026年12月5日，本期关注 GitHub 热门榜上的 AI 代理技能、生成式界面、代理金融研究，以及安全与知识获取工具。
+
+日榜中，OpenUI 定位为生成式用户界面的开放标准，适合希望规范 AI 生成界面方式的开发者。TradingAgents 则面向代理式金融研究，代表 AI 代理正在从通用辅助工具进一步进入金融研究场景。
+
+到了周榜，Claude BugHunter 值得关注，它是一套面向漏洞挖掘和外部红队工作的 Claude Code 技能包，覆盖多种核心漏洞类别，并提供企业身份与基础设施攻击矩阵；今天它也出现在月榜。Last 30 Days Skill 则能跨 Reddit、X、YouTube、TikTok、Hacker News、Polymarket 等来源研究指定主题，再整理成有依据的摘要，适合做近期信息追踪。
+
+CLI-Anything 同样同时出现在周榜和月榜，它的目标是让更多软件原生支持代理操作，让 AI 代理可以通过命令行使用各类工具。
+
+月榜中，NVIDIA 的 Auto Ontology 是一个在数据之上构建语义图谱推理层的 Python 框架，可用于生成更确定的查询、改善上下文检索，并提升大语言模型和代理工作流的可解释性。
+
+整体来看，热门项目正在围绕代理技能、界面生成、金融研究、安全审计、信息检索和语义推理持续补齐能力，AI 代理的工具链正变得更加完整。</description><enclosure url="https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-12-05-a13d119287ab5d4da3731ccf8a0dfe2c408a46059e5a4b5cf06f87df22d6d537.mp3" length="1824756" type="audio/mpeg"/></item>
+<item><title>GitHub 热点速播 · 2026-12-04</title><guid isPermaLink="false">https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-12-04-9d0980ce6a9565239154a885c3382078733a8d93669fa5ab414e5d41ba957fe7.mp3</guid><pubDate>Thu, 03 Dec 2026 19:30:43 GMT</pubDate><description>今天是2026年12月4日，本期关注 GitHub 热门榜上正在完善真实工作流的 AI 代理工具，主题是人机协作、软件操作、安全审查和持续记忆。
+
+今天的日榜快照主要是通用占位项目，缺少可核实的功能信息，因此不强行解读。把视线转向周榜，Plannotator 是一处让人与代理保持同步的协作工作区，支持制定计划、注释和审查代码、与团队共享进展，也能一键把反馈发送给代理。从此前快照看，它在周榜和月榜都反复出现。
+
+n8n 的个人代理 nod 则更像一个住在自己电脑里的助手，可以追踪发票、准备通话，并在真实网站上取消试用订阅；不过它在执行操作前会先征求确认，也能使用用户选择的模型在本地运行。阿里巴巴的 Open Code Review 关注代码审查，把确定性检查流程与大语言模型代理结合起来，能够给出精确到代码行的评论，并覆盖空指针、线程安全、跨站脚本和 SQL 注入等常见问题。
+
+月榜里，Cloudflare 的安全审计技能支持多阶段审计，并提供经过独立验证、便于机器读取的结果。Claude Mem 关注代理的跨会话记忆，它会记录会话中的操作，经过压缩后再把相关上下文注入后续任务，让不同会话能够延续之前的工作。Magpie 则把 Claude、ChatGPT、Copilot、Kimi Code 等多个订阅计划汇集起来，供 Claude Code、Codex 等代理使用；当前一个额度耗尽时，还可以切换到下一个继续工作。
+
+整体来看，热门项目正在从单纯生成代码，转向补齐协作、操作、安全、记忆和模型续接，AI 代理的工具链正逐渐形成更贴近真实工作的闭环。</description><enclosure url="https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-12-04-9d0980ce6a9565239154a885c3382078733a8d93669fa5ab414e5d41ba957fe7.mp3" length="2219892" type="audio/mpeg"/></item>
+<item><title>GitHub 热点速播 · 2026-12-02</title><guid isPermaLink="false">https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-12-02-d8aa2dd23e280695b2cb59f1b191e5e5f5f4c90c60f3f007ceefe9606299011a.mp3</guid><pubDate>Wed, 02 Dec 2026 15:07:43 GMT</pubDate><description>今天是2026年12月2日，本期关注 GitHub 热门榜上正在加速实用化的 AI 代理工具，主题涵盖安全检查、软件操作、知识获取、代码审查和长期记忆。
+
+先看日榜。Claude BugHunter 连续多天受到关注，它是一套面向漏洞排查和外部红队工作的技能包，覆盖多种核心漏洞类别，还提供企业身份与基础设施攻击矩阵，适合系统化开展代码安全检查。CLI-Anything 同样持续留在日榜，目标是让更多软件原生支持代理，让 AI 代理可以通过命令行操作日常工具。Firecrawl 则补上了知识获取这一环，它能把代理连接到网络，也能接入 Alexandria 资源库，方便开发者构建更丰富的数据入口。
+
+到了周榜，n8n 推出的个人代理 nod 拥有自己的计算机，可以追踪发票、准备通话，并在真实网站上取消试用订阅；不过它会在行动前先征求确认，也能使用用户选择的模型在本地运行。阿里巴巴的 Open Code Review 把确定性检查流程与大语言模型代理结合起来，能够给出精确到代码行的评论，并覆盖空指针、线程安全、跨站脚本和 SQL 注入等常见问题。
+
+放到月榜，Claude Mem 关注的是代理的跨会话记忆。它会记录代理在会话中的操作，经过压缩后再把相关上下文注入后续任务，让不同会话能够延续之前的工作。
+
+整体来看，热门项目正在从单纯生成内容，转向补齐安全检查、工具操作、知识入口、代码审查和持续记忆，AI 代理正逐步形成更贴近真实工作的完整闭环。</description><enclosure url="https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-12-02-d8aa2dd23e280695b2cb59f1b191e5e5f5f4c90c60f3f007ceefe9606299011a.mp3" length="2104692" type="audio/mpeg"/></item>
+<item><title>GitHub 热点速播 · 2026-12-01</title><guid isPermaLink="false">https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-12-01-bbafd8043a3d639dc3872071022b8be5a245c523702875afc137e3da093708a8.mp3</guid><pubDate>Tue, 01 Dec 2026 08:33:48 GMT</pubDate><description>今天是2026年12月1日，本期关注 GitHub 热门榜上正在走向实用化的 AI 代理工具，重点看看安全检查、软件操作、知识获取、本地训练和模型调度。
+
+日榜里，Claude BugHunter 已经连续多天受到关注。它是一套面向漏洞发现和外部红队工作的 Claude Code 技能包，覆盖多种常见漏洞类别，还提供企业身份与基础设施攻击矩阵，适合系统化开展代码安全检查，今天也进入了月榜。CLI-Anything 同样连续多天出现，目标是让更多软件具备代理原生能力，让 AI 代理可以通过命令行直接操作日常工具。
+
+知识获取方面，Firecrawl 也在日榜持续受到关注。它把代理连接到网络及其他信息资源，帮助开发者构建更丰富的数据入口。MiniMind 则把模型训练做得更轻量，宣称可以在两小时内从零训练一个六千四百万参数的小型模型，适合想了解训练流程或做本地实验的人。
+
+放到更长时间维度的月榜，Cloudflare 的安全审计技能依然值得关注。它采用多阶段审计流程，输出经过独立验证、便于机器读取的结果。Anthropic 的代理技能公共仓库则提供了可复用的 Agent Skills 资源，方便开发者给不同编码代理补充专业能力。Magpie 关注的是模型和订阅的统一调度，可以把 Claude、ChatGPT、Copilot、Kimi Code 等计划汇总起来，在 Claude Code、Codex 等代理中切换使用；当前一个额度耗尽后，还能由下一个继续接管。
+
+整体来看，本期趋势很清晰：热门项目不再只追求生成内容，而是在补齐安全、软件操作、知识入口、本地训练和模型续接，AI 代理正在形成更贴近真实工作的完整闭环。</description><enclosure url="https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-12-01-bbafd8043a3d639dc3872071022b8be5a245c523702875afc137e3da093708a8.mp3" length="2259636" type="audio/mpeg"/></item>
+<item><title>GitHub 热点速播 · 2026-11-30</title><guid isPermaLink="false">https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-30-023a4f72ecca96b359b8715b938226ceb1a08c64fa16f44c6bab323c63e2bd82.mp3</guid><pubDate>Mon, 30 Nov 2026 00:04:53 GMT</pubDate><description>今天是2026年11月30日，本期关注 GitHub 热门榜上正在走向真实工作流的 AI 代理工具。
+
+先看日榜。Claude BugHunter 专门面向漏洞挖掘和外部红队工作，覆盖多种常见漏洞类别，还提供企业身份与基础设施攻击矩阵，适合系统化开展代码安全检查，它已经连续多天出现在日榜，今天也进入了月榜。CLI-Anything 的目标更直接，就是让更多软件具备代理原生能力，方便 AI 代理通过命令行操作日常工具，它同样连续多天受到关注。Firecrawl 则补上了知识获取这一环，通过统一接口搜索、抓取并访问大量数据来源，方便开发者为代理构建更丰富的信息入口。
+
+来到周榜，Stitch Skills 是一套面向 Stitch MCP 服务器的代理技能库，遵循开放的技能标准，可与多种主流编码代理配合使用。最近几天，它连续同时出现在日榜、周榜和月榜。n8n 推出的个人代理 nod 也有自己的计算机，可以追踪发票、准备通话，并在真实网站上取消试用订阅；不过它在行动前会先征求确认，也能使用用户选择的模型在本地运行。
+
+月榜里，Magpie 提供统一的模型使用方式，可以把 Claude、ChatGPT、Copilot、Kimi Code 等多个订阅计划汇集起来，供 Claude Code、Codex 等代理使用；当前一个额度耗尽时，还能切换到下一个继续工作。
+
+整体来看，热门项目正在从单纯生成内容，转向补齐安全检查、软件操作、知识获取、人机确认和模型续接，AI 代理正逐步形成更贴近真实工作的完整闭环。</description><enclosure url="https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-30-023a4f72ecca96b359b8715b938226ceb1a08c64fa16f44c6bab323c63e2bd82.mp3" length="2045940" type="audio/mpeg"/></item>
+<item><title>GitHub 热点速播 · 2026-11-29</title><guid isPermaLink="false">https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-29-0fd15379aafb18a56cf3b600afb996db0d411534e0ba97ed485ffc13e4308c85.mp3</guid><pubDate>Sat, 28 Nov 2026 23:39:15 GMT</pubDate><description>今天是2026年11月29日，本期关注 GitHub 热门榜上正在走向实用化的 AI 代理工具，主题是安全检查、规范开发、软件操作与人机协作。
+
+先看日榜，Claude BugHunter 最近连续多天受到关注。这是一套面向漏洞捕捉和外部红队工作的技能包，覆盖多种核心漏洞类别，还提供企业身份与基础设施攻击矩阵，适合用于系统化的代码安全检查。Superpowers 则把代理技能框架与软件开发方法论结合起来，帮助编码代理按照更完整的流程参与开发。CLI Anything 的目标更直接，就是让更多软件具备代理原生能力，方便 AI 代理通过命令行操作日常工具。
+
+到了周榜，Plannotator 是一处让人与代理保持同步的协作空间，支持制定计划、注释和审查代码、与团队共享进展，也能一键把反馈发送给代理；它同时出现在月榜。Stitch Skills 则提供面向 Stitch MCP 服务器的代理技能，遵循开放的技能标准，并兼容多种主流编码代理，今天也同时出现在日榜、周榜和月榜。n8n 推出的个人代理 nod 也值得关注，它拥有自己的计算机，可以追踪发票、准备通话，并在真实网站上取消试用订阅，不过执行操作前会先征求确认，还能使用用户选择的模型在本地运行。
+
+月榜中，Claude Mem 关注的是代理的跨会话记忆。它会记录代理在会话中的操作，经过压缩后再把相关上下文注入后续任务，让不同会话能够延续之前的工作。
+
+整体来看，热门项目正在从单纯生成代码，转向补齐安全检查、规范开发、软件操作、协作反馈和长期记忆，AI 代理正逐步形成更贴近真实工作的完整闭环。</description><enclosure url="https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-29-0fd15379aafb18a56cf3b600afb996db0d411534e0ba97ed485ffc13e4308c85.mp3" length="2285556" type="audio/mpeg"/></item>
+<item><title>GitHub 热点速播 · 2026-11-28</title><guid isPermaLink="false">https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-28-1a67c0a218cf7a5ef00407cca29e36a2c4b00af00760e65800c2ff8b6ddb57d8.mp3</guid><pubDate>Sat, 28 Nov 2026 01:28:47 GMT</pubDate><description>今天是2026年11月28日，本期关注 GitHub 热门榜上正在进入真实工作流的 AI 代理工具。
+
+日榜里，Claude BugHunter 最近持续受到关注，它是一套面向漏洞发现和外部红队工作的技能包，覆盖多种常见漏洞类别，并加入企业身份与基础设施攻击矩阵，适合系统化开展代码安全检查。CLI-Anything 的目标则更直接，就是让更多软件具备代理原生能力，方便 AI 代理通过命令行操作日常工具。这两个项目最近每天都出现在日榜中，安全检查和软件接入依然是热门方向。
+
+到了周榜，n8n 推出的个人代理 nod 拥有自己的计算机，可以追踪发票、准备通话，并在真实网站上取消试用订阅；不过它会在执行操作前先征求确认，也能使用用户选择的模型在本地运行。Plannotator 则是一处让人与代理保持同步的协作空间，支持制定计划、注释和审查代码、与团队共享进展，并把反馈一键发送给代理，最近同时出现在周榜和月榜。
+
+月榜中，Anthropic 的代理技能公共仓库持续受到关注，为开发者提供可复用的 Agent Skills。Claude Mem 关注的则是跨会话记忆，它会记录代理在会话中的操作，经过压缩后注入后续任务，让不同会话能够延续之前的工作。
+
+整体来看，这周的热门项目正在围绕安全检查、软件操作、人机协作和长期记忆补齐能力，AI 代理正加速形成更贴近真实工作的闭环。</description><enclosure url="https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-28-1a67c0a218cf7a5ef00407cca29e36a2c4b00af00760e65800c2ff8b6ddb57d8.mp3" length="1941684" type="audio/mpeg"/></item>
+<item><title>GitHub 热点速播 · 2026-11-27</title><guid isPermaLink="false">https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-27-a689168391df9dbd44d5bcbaedca44f5bed9553b40d1856a223b8279150982f8.mp3</guid><pubDate>Fri, 27 Nov 2026 01:43:58 GMT</pubDate><description>今天是2026年11月27日，本期关注 GitHub 热门榜上正在走向实用化的 AI 代理工具，主题是安全检查、规范开发、实际操作、人机协作与模型管理。
+
+日榜里，Claude BugHunter 专门面向漏洞挖掘和外部红队工作，覆盖多种核心漏洞类别，并加入企业身份与基础设施攻击矩阵，适合用来系统化开展代码安全检查。Superpowers 则把代理技能框架与软件开发方法论结合起来，帮助编码代理按照更完整的流程参与开发。CLI Anything 的目标很直接，就是让更多软件具备代理原生能力，方便 AI 代理接入日常工具。
+
+来到周榜，n8n 推出的个人代理 nod 拥有自己的计算机，可以追踪发票、准备电话，以及在真实网站上取消试用订阅；不过它在行动前会先征求确认，并且支持在本地使用自己选择的模型。Plannotator 则是一处让人与代理保持同步的协作空间，支持制定计划、注释和审查代码、与团队共享进展，也能一键把反馈发送给代理，近期同时出现在周榜和月榜。
+
+月榜中，Magpie 提供了更统一的模型使用方式，可以把 Claude、ChatGPT、Copilot、Kimi Code 等多个订阅计划汇集起来，供 Claude Code、Codex 等代理使用；当前一个额度耗尽时，还能切换到下一个继续工作。
+
+整体来看，热门项目正在从单纯生成内容，转向补齐安全、软件操作、协作反馈和模型管理，AI 代理正在形成更完整、也更贴近真实工作的工作闭环。</description><enclosure url="https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-27-a689168391df9dbd44d5bcbaedca44f5bed9553b40d1856a223b8279150982f8.mp3" length="1978548" type="audio/mpeg"/></item>
+<item><title>GitHub 热点速播 · 2026-11-26</title><guid isPermaLink="false">https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-26-dba931843b3eeaa7ff4e9e5b54be221a70210f9e38ce3a2cb2c720b21c93c4e7.mp3</guid><pubDate>Thu, 26 Nov 2026 01:47:35 GMT</pubDate><description>今天是2026年11月26日，本期关注 GitHub 热门榜中正在走向实用化的 AI 代理工具，以及它们在安全、开发、软件操作和人机协作上的新进展。
+
+先看日榜。Claude BugHunter 最近几天持续受到关注，它是一套面向漏洞挖掘和外部红队工作的 Claude Code 技能包，覆盖多种核心漏洞类别，还提供企业身份与基础设施攻击矩阵，今天也进入了月榜。Superpowers 则把代理技能框架与软件开发方法论结合起来，帮助编码代理按照更完整的流程参与开发。CLI-Anything 的目标更直接，就是让更多软件具备代理原生能力，让 AI 代理能够通过命令行操作日常工具。
+
+来到周榜，n8n 推出的个人代理 nod 获得了关注。它拥有自己的计算机，可以追踪发票、准备电话，并在真实网站上取消试用订阅，不过执行操作前会先征求确认；它还支持在本地选择模型运行。
+
+Plannotator 同时出现在周榜和月榜，是一处让人与代理保持同步的协作空间。它支持制定计划、注释和审查代码、与团队共享进展，也能一键把反馈发送给代理。
+
+月榜里，Magpie 提供统一的模型选择入口，可以从菜单栏为 Codex 选择 DeepSeek、为 Claude Code 选择 Kimi，最近几天也持续出现在月榜。
+
+整体来看，热门项目正在从单纯生成代码，转向补齐安全检查、规范开发、软件操作、协作反馈和模型管理，AI 代理正逐步形成可以落地的工作闭环。</description><enclosure url="https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-26-dba931843b3eeaa7ff4e9e5b54be221a70210f9e38ce3a2cb2c720b21c93c4e7.mp3" length="2009652" type="audio/mpeg"/></item>
+<item><title>GitHub 热点速播 · 2026-11-25</title><guid isPermaLink="false">https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-25-43cc4866bf7591e84f114eeff1eab0ecf097830c23ea7d1759ab0f8e2670e963.mp3</guid><pubDate>Wed, 25 Nov 2026 03:35:07 GMT</pubDate><description>今天是2026年11月25日，本期关注 GitHub 热门榜上正在走向实用化的 AI 代理工具，主题是安全检查、技能框架、软件操作、人机协作和模型切换。
+
+从日榜来看，Claude BugHunter 已经连续多天受到关注，它是一套面向漏洞发现和外部红队工作的 Claude Code 技能包，覆盖多种核心漏洞类别，并提供企业身份与基础设施攻击矩阵，今天也进入了月榜。Superpowers 同样持续出现在日榜，它把代理技能框架与软件开发方法论结合起来，目标是让编码代理按照更完整的流程参与开发。CLI-Anything 则希望让更多软件具备代理原生能力，让 AI 代理可以通过命令行直接操作各种工具。
+
+到了周榜，Plannotator 持续受到关注，这是一个让人与代理保持同步的协作空间，支持制定计划、注释和审查代码、与团队共享进展，也能一键把反馈发送给代理。Stitch Skills 则提供面向 Stitch MCP 服务器的代理技能库，遵循开放的技能标准，可与 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理配合，今天同时出现在日榜、周榜和月榜。
+
+在月榜中，Magpie 提供了一个统一的模型选择入口，可以从菜单栏为 Codex 选择 DeepSeek、为 Claude Code 选择 Kimi，它已连续两天进入月榜。
+
+整体来看，热门项目正在从单纯生成代码，转向补齐安全、软件操作、协作交付和模型管理，AI 代理的工具链正加速形成可落地的工作闭环。</description><enclosure url="https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-25-43cc4866bf7591e84f114eeff1eab0ecf097830c23ea7d1759ab0f8e2670e963.mp3" length="2032692" type="audio/mpeg"/></item>
+<item><title>GitHub 热点速播 · 2026-11-25</title><guid isPermaLink="false">https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-25-066031be1f8a4b2db29dbf6296786fe2c07749ad3024175d6704032bf63750cf.mp3</guid><pubDate>Wed, 25 Nov 2026 02:22:57 GMT</pubDate><description>今天是2026年11月25日，本期关注 GitHub 热门榜上正在加速进入真实工作流的 AI 代理工具。
+
+先看日榜，Claude BugHunter 已经连续多天出现。它是一套面向漏洞挖掘和外部红队工作的 Claude Code 技能包，覆盖常见漏洞类别，并加入企业身份和基础设施攻击矩阵，适合系统化开展代码安全检查。CLI-Anything 的目标则更直接，就是让更多软件具备代理原生能力，让 AI 代理能够通过命令行操作日常工具。Firecrawl 则补上了知识获取这一环，通过统一接口搜索、抓取和访问众多数据来源，方便开发者为代理构建更丰富的信息入口。
+
+到了周榜，Plannotator 是一处让人与代理保持同步的协作空间，支持制定计划、注释和审查代码、与团队共享进展，也能一键把反馈发送给代理。它同时出现在月榜，说明这种围绕人机协作设计的工具正在获得持续关注。Stitch Skills 则提供面向 Stitch MCP 服务器的代理技能，遵循开放的技能标准，并兼容多种主流编码代理；今天它同时出现在三个榜单中。
+
+月榜中，HyperFrames 是一款开源 AI 视频编辑器，既可以编辑自己的素材，也可以用 Claude Code、Codex 或 Studio 应用创建和重做视频，最终通过 HTML 渲染为 MP4，让 AI 视频从单纯生成走向可编辑成果。
+
+整体来看，热门项目正在围绕安全检查、软件操作、知识获取、团队协作和可编辑内容持续补齐能力，AI 代理正在形成更完整、更容易落地的工作闭环。</description><enclosure url="https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-25-066031be1f8a4b2db29dbf6296786fe2c07749ad3024175d6704032bf63750cf.mp3" length="2009652" type="audio/mpeg"/></item>
+<item><title>GitHub 热点速播 · 2026-11-24</title><guid isPermaLink="false">https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-24-722a76ee8aa336e7ec22c4a373ffdf551bb780a2a8b4816fc5649271f5e855fb.mp3</guid><pubDate>Tue, 24 Nov 2026 03:58:27 GMT</pubDate><description>今天是2026年11月24日，本期关注 GitHub 热门榜上正在走向完整工作流的 AI 代理工具。
+
+日榜里，Claude BugHunter 连续多天受到关注，并进入月榜。它是一套面向漏洞发现和外部红队工作的 Claude Code 技能包，覆盖多种常见漏洞类别，还提供企业身份与基础设施攻击矩阵，适合系统化开展安全检查。CLI-Anything 则希望让更多软件具备代理原生能力，让 AI 代理能够通过命令行操作日常工具。Firecrawl 补上了知识获取这一环，通过统一接口搜索、抓取并访问大量数据源，方便开发者为代理构建更丰富的信息入口。
+
+到了周榜，Plannotator 是一处让人与代理保持同步的协作空间，支持制定计划、注释和审查代码、与团队共享进展，也能一键把反馈发送给代理，它同时出现在周榜和月榜。阿里巴巴的 Open Code Review 则把确定性检查流程与大语言模型代理结合起来，可以给出精确到代码行的评论，并覆盖空指针、线程安全、跨站脚本和 SQL 注入等常见问题。
+
+月榜中，Claude Mem 继续关注代理的跨会话记忆。它会记录代理在会话中的操作，经过压缩后再把相关上下文注入后续任务，让不同会话能够延续之前的工作。
+
+整体来看，热门项目正在从单纯生成内容，转向补齐安全检查、软件操作、知识获取、协作交付和持续记忆，AI 代理正加速形成可以落地的工作闭环。</description><enclosure url="https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-24-722a76ee8aa336e7ec22c4a373ffdf551bb780a2a8b4816fc5649271f5e855fb.mp3" length="1931892" type="audio/mpeg"/></item>
+<item><title>GitHub 热点速播 · 2026-11-23</title><guid isPermaLink="false">https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-23-547b38e83d530da40ac13df187d35c7ac1a44fae4cbe0643999e89a683bdb5d5.mp3</guid><pubDate>Sun, 22 Nov 2026 23:36:10 GMT</pubDate><description>今天是2026年11月23日，本期关注 GitHub 热门榜上正在完善实际工作流的 AI 代理工具。
+
+先看日榜，连续多天受到关注的 Claude BugHunter，是一套面向漏洞发现和外部红队工作的 Claude Code 技能包，覆盖多种常见漏洞类别，还加入企业身份与基础设施攻击矩阵，适合希望系统化检查代码安全的团队。CLI Anything 的目标更直接，就是让更多软件具备代理原生能力，让 AI 代理可以通过命令行操作日常工具。Firecrawl 则补上了知识获取这一环，它通过统一接口搜索、抓取并访问众多数据来源，方便开发者为代理构建更丰富的信息入口。
+
+到了周榜，Plannotator 是一处让人与代理保持同步的协作空间，支持制定计划、注释和审查代码、与团队共享进展，也能一键把反馈发送给代理。Open Code Review 则把确定性检查流程与大语言模型代理结合起来，能够给出精确到代码行的评论，并覆盖空指针、线程安全、跨站脚本和 SQL 注入等常见问题。
+
+月榜中，Claude Mem 继续关注代理的跨会话记忆。它会记录代理在会话中的操作，经过压缩后再把相关上下文注入后续任务，让不同会话能够延续之前的工作。
+
+整体来看，热门项目正在从单纯生成内容，转向补齐安全检查、软件操作、知识获取、协作交付和持续记忆，AI 代理正加速形成可以落地的工作闭环。</description><enclosure url="https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-23-547b38e83d530da40ac13df187d35c7ac1a44fae4cbe0643999e89a683bdb5d5.mp3" length="1914612" type="audio/mpeg"/></item>
+<item><title>GitHub 热点速播 · 2026-11-22</title><guid isPermaLink="false">https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-22-4af86d782d526ad2547a4dbb5baffef44852e735295e2ffc578b2f6c58537658.mp3</guid><pubDate>Sat, 21 Nov 2026 23:10:13 GMT</pubDate><description>今天是 2026 年 11 月 22 日，本期关注 GitHub 热门榜上正在深入实际工作流的 AI 代理工具。
+
+日榜里，Claude BugHunter 已经连续多天出现。它是一套用于漏洞狩猎和外部红队工作的 Claude Code 技能包，覆盖多种常见漏洞类别，还加入企业身份和基础设施攻击矩阵，适合希望系统化检查代码安全的团队。CLI-Anything 的目标则是让更多软件具备代理原生能力，让 AI 代理能够通过命令行直接操作日常工具。Firecrawl 则补上了知识获取这一环，通过统一接口搜索、抓取并访问众多数据源，方便开发者给代理构建更丰富的信息入口。
+
+到了周榜，Plannotator 持续受到关注。它是一处让人与代理保持同步的协作空间，支持制定计划、注释和审查代码、与团队共享进展，也能一键把反馈发送给代理，今天也进入了月榜。Stitch Skills 则提供了一组面向 Stitch MCP 服务器的代理技能，遵循开放的技能标准，并兼容多种主流编码代理；它今天同时出现在三个榜单中。
+
+月榜里的 Claude Mem 继续关注代理的跨会话记忆。它会记录代理在会话中的操作，经过压缩后再把相关上下文注入后续任务，让不同会话能够延续之前的工作。
+
+整体来看，热门项目正在从单纯生成内容，转向补齐安全检查、软件操作、知识获取、协作交付和持续记忆，AI 代理正加速形成可以落地的工作闭环。</description><enclosure url="https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-22-4af86d782d526ad2547a4dbb5baffef44852e735295e2ffc578b2f6c58537658.mp3" length="1898484" type="audio/mpeg"/></item>
+<item><title>GitHub 热点速播 · 2026-11-21</title><guid isPermaLink="false">https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-21-24fb8407da57e160a4e23c8368ac2ab5c5fec4e339fe116b95b57b2aa6f2831f.mp3</guid><pubDate>Fri, 20 Nov 2026 23:59:58 GMT</pubDate><description>今天是2026年11月21日，本期关注 GitHub 热门榜上正在走向成熟工作流的 AI 代理工具，重点看看安全审查、软件操作、知识获取、人机协作与长期记忆。
+
+日榜里，Claude BugHunter 是一套面向漏洞狩猎和外部红队工作的 Claude Code 技能包，覆盖多种常见漏洞类别，并加入企业身份和基础设施攻击矩阵，适合用于系统性的安全检查。它连续两天出现在日榜，也进入了月榜。Superpowers 则把代理技能框架与软件开发方法论结合起来，关注如何让编码代理按照更完整的流程参与开发；它也连续三天留在日榜。
+
+同样连续三天受到关注的 CLI Anything，目标是让更多软件具备代理原生能力，让 AI 代理能够通过命令行使用各种日常工具。Firecrawl 则补上了知识获取这一环，它通过统一接口搜索、抓取和访问众多数据来源，适合为代理构建更丰富的信息入口。
+
+来到周榜，Plannotator 是一处让人与代理保持同步的协作空间，支持制定计划、注释和审查代码、与团队共享进展，也能一键把反馈发送给代理。它同时出现在周榜和月榜，显示出人机协作正在成为独立工具类别。
+
+月榜中，Claude Mem 继续关注代理的跨会话记忆。它会记录代理在会话中的操作，经过压缩后再把相关上下文注入后续任务，让不同会话能够延续之前的工作。
+
+整体来看，热门项目正在从单纯生成内容，转向补齐安全检查、软件操作、知识获取、协作交付和持续记忆，AI 代理正逐步形成可落地的工作闭环。</description><enclosure url="https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-21-24fb8407da57e160a4e23c8368ac2ab5c5fec4e339fe116b95b57b2aa6f2831f.mp3" length="2115060" type="audio/mpeg"/></item>
+<item><title>GitHub 热点速播 · 2026-11-20</title><guid isPermaLink="false">https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-20-bd5d5229e886aa664b6055a77b7585fa182f64b6509c8af644918fbf17ca5ca7.mp3</guid><pubDate>Fri, 20 Nov 2026 00:36:26 GMT</pubDate><description>2026年11月20日，本期关注 GitHub 热门榜上正在走向成熟工作流的 AI 代理工具，重点看看安全审计、软件操作、团队协作和长期记忆。
+
+日榜中，Claude BugHunter 是一套面向漏洞狩猎和外部红队工作的 Claude Code 技能包，覆盖多种常见漏洞类别，还加入企业身份与基础设施攻击矩阵。它同时出现在月榜，适合用于系统性的安全检查。Superpowers 则把代理技能框架与软件开发方法论结合起来，关注如何让编码代理按照更完整的流程参与开发。CLI-Anything 的目标更直接，就是让更多软件具备代理原生能力，方便 AI 代理接入日常工具。
+
+到了周榜，Plannotator 是一处让人与代理保持同步的协作空间，支持制定计划、注释和审查代码、与团队分享进展，也能一键把反馈发送给代理。它近期同时出现在周榜和月榜，反映出人机协作正在成为独立工具类别。FFmpeg Skill 则把视频剪辑能力带到本地，提供剪切、字幕、画面重构、响度调整和平台导出等功能，不需要云端服务或接口密钥，适合希望由代理直接处理视频素材的用户。
+
+月榜中，Claude Mem 继续关注代理的跨会话记忆。它会记录代理在会话中的操作，经过压缩后再把相关上下文注入后续任务，让不同会话能够延续之前的工作。
+
+整体来看，热门项目正在从单纯生成内容，转向补齐安全检查、软件操作、协作交付和持续记忆，AI 代理正逐步形成可落地的工作闭环。</description><enclosure url="https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-20-bd5d5229e886aa664b6055a77b7585fa182f64b6509c8af644918fbf17ca5ca7.mp3" length="2037876" type="audio/mpeg"/></item>
+<item><title>GitHub 热点速播 · 2026-11-19</title><guid isPermaLink="false">https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-19-6a35420c04437a11af01c459e538f055bcd91b8d895a0204a9e24f737a39c99b.mp3</guid><pubDate>Thu, 19 Nov 2026 00:35:30 GMT</pubDate><description>2026年11月19日，今天我们关注 GitHub 热门榜上正在走向实用化的 AI 代理工具，重点看看软件操作、跨平台调研、科研写作、团队协作和视频制作。
+
+先看日榜。CLI-Anything 的目标很直接，就是让更多软件具备代理原生能力，让 AI 代理能够通过命令行使用各种工具。Last 30 Days Skill 则可以跨 Reddit、X、YouTube、Hacker News、Polymarket 和网页研究指定主题，再整理成有依据的摘要，适合做近期舆情和资料追踪。PaperOrchestra 是一个自动化科研论文写作的多代理框架，可以让多个代理协同完成研究论文，这类项目已经连续几天出现在日榜。
+
+到了周榜，Plannotator 是一处让人与代理保持同步的协作空间，支持制定计划、注释和审查代码、与团队共享进展，也能一键把反馈发送给代理。它持续受到关注，也进入了月榜。Anthropic 的 Agent Skills 公共仓库同样在周榜和月榜中持续出现，为开发者提供可复用的代理技能资源。
+
+月榜里，HyperFrames 把 AI 视频进一步做成可以真正编辑的开源项目。用户描述视频需求后，得到的是能够继续修改、调整到具体帧的项目，而不是只能播放的生成结果。
+
+整体来看，热门项目正在从单纯生成内容，转向让代理更可靠地操作软件、搜集证据、协作交付并制作可编辑成果，AI 代理正在补齐真正进入工作流程所需的能力。</description><enclosure url="https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-19-6a35420c04437a11af01c459e538f055bcd91b8d895a0204a9e24f737a39c99b.mp3" length="1924980" type="audio/mpeg"/></item>
+<item><title>GitHub 热点速播 · 2026-11-18</title><guid isPermaLink="false">https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-18-666cf0aa68f57fe6a00c4feeb96a24d9a1e0fcba3152fa482d8abb8f079be3ee.mp3</guid><pubDate>Tue, 17 Nov 2026 23:01:45 GMT</pubDate><description>2026年11月18日，本期关注 GitHub 热门榜上正在深入实际工作流的 AI 代理工具。
+
+先看日榜，Claude BugHunter 是一套面向漏洞狩猎和外部红队工作的技能包，覆盖多种常见漏洞类别，并加入企业身份和基础设施攻击矩阵，适合用于系统性的安全检查。阿里巴巴的 Open Code Review 则把确定性检查流程与大语言模型代理结合起来，能够给出精确到代码行的评论，并覆盖空指针、线程安全、跨站脚本和 SQL 注入等常见问题，它也进入了本周热门项目。腾讯的 LoopForge 关注代理的交付流程，它支持自托管，并通过脚本和人工审批节点来编排多种编程代理。
+
+到了周榜，Agent Browser 为 AI 代理提供浏览器自动化命令行工具，让代理能够直接操作网页，这个项目同时出现在月榜。Chrome DevTools MCP 则把 Chrome 开发工具接入编码代理，适合需要借助真实浏览器环境进行检查和调试的场景。
+
+月榜里，Claude Mem 专注于代理的跨会话记忆，可以记录代理在会话中的操作，经过压缩后再把相关上下文注入后续任务。Cloudflare 的安全审计技能也值得关注，它采用多阶段审计流程，并输出经过独立验证、便于机器读取的结果。
+
+整体来看，热门项目正在围绕安全审查、交付流程、浏览器操作和长期记忆持续补齐能力，AI 代理正在从单一任务助手走向更完整的工程协作体系。</description><enclosure url="https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-18-666cf0aa68f57fe6a00c4feeb96a24d9a1e0fcba3152fa482d8abb8f079be3ee.mp3" length="1886964" type="audio/mpeg"/></item>
+<item><title>GitHub 热点速播 · 2026-11-17</title><guid isPermaLink="false">https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-17-3ac418bbc10d6920093f648d3cb29b1faa2acbbfe2c76b2831b6bc236a6eda9b.mp3</guid><pubDate>Tue, 17 Nov 2026 04:22:57 GMT</pubDate><description>今天是2026年11月17日，本期关注 GitHub 热门榜上正在深入真实工作流的 AI 代理工具。
+
+日榜里，AG-UI 连续两天受到关注。它是一套代理与用户交互协议，目标是让 AI 代理能够接入前端应用，为人机交互提供统一接口。Univer 同样连续两天在日榜出现，它提供面向人和 AI 代理的开放办公能力，可以把文档编辑、表格计算、协作和文件处理集成进自己的产品。
+
+Plannotator 则同时出现在日榜和周榜，它是一处让人与代理保持同步的协作空间，支持制定计划、注释和审查代码、与团队共享进展，也能一键把反馈发送给代理。
+
+到了周榜，Meta 的 Astryx 已经连续三天出现。这是一个完全可定制、面向代理优化的开源设计系统，适合希望统一界面规范，并让设计规则能够被 AI 代理直接使用的团队。Anthropic 的代理技能公开库也持续出现在周榜和月榜，为开发者提供可复用的代理技能资源。
+
+月榜中，Cloudflare 的安全审计技能已经连续多天同时进入周榜和月榜。它支持多阶段安全审计，并提供经过独立验证、便于机器读取的结果，适合希望把安全检查纳入代理开发流程的团队。
+
+整体来看，热门项目正在从单纯生成代码，继续扩展到交互协议、办公协作、设计系统、长期技能积累和安全审计，AI 代理的工具链正在变得更加完整。</description><enclosure url="https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-17-3ac418bbc10d6920093f648d3cb29b1faa2acbbfe2c76b2831b6bc236a6eda9b.mp3" length="1860468" type="audio/mpeg"/></item>
+<item><title>GitHub 热点速播 · 2026-11-17</title><guid isPermaLink="false">https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-17-51c72b594b5505f67b13cd4009b9852e5d5b151293c224436fc7d129f34a8ec6.mp3</guid><pubDate>Tue, 17 Nov 2026 00:08:32 GMT</pubDate><description>2026年11月17日，今天我们关注 GitHub 热门榜上的 AI 代理项目，重点看看代理如何融入前端应用、办公协作、代码审查、浏览器操作和长期记忆。
+
+先看日榜，AG-UI 是一套代理与用户的交互协议，目标是把 AI 代理接入前端应用，让人和代理能够在产品界面中更自然地协作。
+
+Plannotator 则更像一个人机协作工作区，支持制定计划、注释和审查代码、与团队共享进展，还能一键把反馈发送给代理。它连续四天出现在日榜，今天也同时出现在周榜和月榜。Univer 也在连续关注中，它提供办公能力开发套件，可以把编辑、计算、协作和文件处理集成到自己的产品中，适合构建同时面向用户和 AI 代理的智能办公平台。
+
+来到周榜，Open Code Review 值得关注。它把确定性检查流程与大语言模型代理结合起来，能够给出精确到代码行的评论，并覆盖空指针、线程安全、跨站脚本和 SQL 注入等常见问题。Agent Browser 则是面向 AI 代理的浏览器自动化命令行工具，为代理操作网页提供统一入口，今天也进入了月榜。
+
+月榜中，Claude Mem 关注的是代理的跨会话记忆。它会记录代理在会话中的操作，经过压缩后把相关上下文注入后续任务，让不同会话之间能够延续工作。
+
+整体来看，本期趋势非常清晰，热门项目正在补齐 AI 代理从交互入口、协作流程到审查、操作和记忆的完整工作链路。</description><enclosure url="https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-17-51c72b594b5505f67b13cd4009b9852e5d5b151293c224436fc7d129f34a8ec6.mp3" length="1970484" type="audio/mpeg"/></item>
+<item><title>GitHub 热点速播 · 2026-11-16</title><guid isPermaLink="false">https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-16-395da179cc58f0ce1689f60573c6e6b0296c44f2fd468078575bdb1d0b12a31b.mp3</guid><pubDate>Mon, 16 Nov 2026 03:13:42 GMT</pubDate><description>2026年11月16日，今天我们关注 GitHub 热门榜上正在加速融入真实业务的 AI 代理工具，重点看看办公协作、前端交互、设计规范、网页操作和长期记忆。
+
+日榜中，Univer 带来了一套面向人和 AI 代理的开放办公能力，可将编辑、计算、协作和文件处理集成到自己的产品中，适合搭建智能办公平台。AG-UI 则是代理与用户之间的交互协议，目标是把 AI 代理接入前端应用，让代理能力更自然地出现在产品界面里。
+
+Plannotator 是一个让人与代理保持同步的协作工作区，支持制定计划、注释和审查代码、与团队共享进展，也能一键把反馈发送给代理。它今天同时出现在日榜和周榜，适合关注人机协作流程的团队。
+
+来到周榜，Meta 的 Astryx 是一个完全可定制、面向代理优化的开源设计系统，适合需要统一界面规范，并希望设计规则能够直接被智能代理使用的团队，它已连续两天进入周榜。Agent Browser 同样值得关注，它为 AI 代理提供浏览器自动化命令行工具，让代理能够直接操作网页，适用于抓取、测试等依赖真实浏览器环境的任务，并且同时出现在周榜和月榜。
+
+月榜中，Claude Mem 专注于代理的跨会话记忆。它会记录代理在会话中的操作，再压缩并注入后续任务，让不同会话能够延续上下文。
+
+整体来看，热门项目正在从单纯生成代码，转向让代理深入办公、设计、网页操作和持续协作，AI 工具链正加速进入更完整的实际工作环境。</description><enclosure url="https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-16-395da179cc58f0ce1689f60573c6e6b0296c44f2fd468078575bdb1d0b12a31b.mp3" length="2031540" type="audio/mpeg"/></item>
+<item><title>GitHub 热点速播 · 2026-11-15</title><guid isPermaLink="false">https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-15-e313aee30dea7539ce8c253f5e9c60cac1cb9c02bdacb0fc18c228835d16a311.mp3</guid><pubDate>Sun, 15 Nov 2026 01:33:38 GMT</pubDate><description>今天是2026年11月15日，本期关注 GitHub 热门榜上正在走向真实工作流的 AI 代理工具。
+
+先看日榜，Plannotator 是一个让人和代理保持同步的协作工作台，支持制定计划、注释和审查代码、与团队共享，并把反馈一键发给代理。Chrome 现代 Web 指南则帮助编码代理及时掌握最新的网页开发实践，这几天持续出现在日榜。阿里巴巴的 Open Code Review 也在继续受到关注，它结合确定性规则与大语言模型代理进行代码审查，既能给出精确到代码行的意见，也覆盖空指针、线程安全、跨站脚本和 SQL 注入等常见风险。
+
+来到周榜，Meta 的 Astryx 是一个完全可定制、面向代理优化的开源设计系统，适合需要统一界面规范，并希望设计规则能够直接被智能代理使用的团队。Agent Browser 同样值得关注，它为 AI 代理提供浏览器自动化能力，让代理能够直接操作网页，适用于抓取、测试等需要真实浏览器环境的任务。
+
+放到月榜，Claude Mem 关注的是代理的跨会话记忆，可以记录会话中的操作，压缩后把相关上下文注入后续任务。这个项目持续受到关注，说明代理如何记住并延续工作，正在成为热门方向。新进入月榜的 Video Shotcraft 则面向 Claude Code 和 Codex，提供可编辑的电影感产品宣传片制作能力，并支持节拍同步、声音设计以及导出到剪映。
+
+整体来看，热门项目正在从单纯的代码生成，扩展到协作规划、代码审查、网页操作、长期记忆和多媒体制作，AI 代理正在加速进入更完整的实际工作环境。</description><enclosure url="https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-15-e313aee30dea7539ce8c253f5e9c60cac1cb9c02bdacb0fc18c228835d16a311.mp3" length="2119668" type="audio/mpeg"/></item>
+<item><title>GitHub 热点速播 · 2026-11-14</title><guid isPermaLink="false">https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-14-2ba5f32a7bed329f10bcc873cf0cb92e784562f9e4fcf82ddd74aea51071c249.mp3</guid><pubDate>Sat, 14 Nov 2026 02:01:02 GMT</pubDate><description>2026年11月14日，今天我们关注 GitHub 热门榜上正在完善的 AI 代理工作流，以及代码审查、浏览器操作和长期记忆等实用工具。
+
+日榜中，阿里巴巴的 open-code-review 值得关注。它采用确定性流程结合大语言模型代理进行代码审查，可给出精确到代码行的评论，并内置空指针、线程安全、跨站脚本和 SQL 注入等多语言规则。Chrome 现代 Web 指南则帮助编码代理掌握最新的 Web 开发实践，过去几天持续出现在日榜。Codex Security 同样保持关注，它提供命令行工具和开发工具包，用于发现、验证并修复安全漏洞。
+
+日榜和周榜同时出现了 daily_stock_analysis。这是一套由大语言模型驱动的多市场股票分析系统，整合多来源行情、实时新闻、决策看板和自动推送，也支持定时运行，适合搭建个人投研工作流。
+
+到了周榜，Agent Browser 专注于代理的浏览器自动化，让代理能够直接操作网页；它同时进入了月榜。Cloudflare 安全审计技能则支持多阶段审计，并输出经过独立验证、便于机器读取的结果，过去几天持续出现在周榜和月榜。
+
+月榜中的 Claude Mem 专注于跨会话记忆。它会记录代理在会话中的操作，再经过压缩，将相关上下文注入后续任务，帮助不同会话延续工作。
+
+整体来看，热门项目的重点正从单纯生成代码，转向让代理具备更可靠的审查、操作、记忆和上下文能力，AI 工具链正在加速融入真实的软件工作流程。</description><enclosure url="https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-14-2ba5f32a7bed329f10bcc873cf0cb92e784562f9e4fcf82ddd74aea51071c249.mp3" length="2056308" type="audio/mpeg"/></item>
+<item><title>GitHub 热点速播 · 2026-11-13</title><guid isPermaLink="false">https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-13-70e8491f2a146347f1b6d423623d30fdd5ae606d239903de40c9ca2b96ff670a.mp3</guid><pubDate>Fri, 13 Nov 2026 02:25:49 GMT</pubDate><description>2026年11月13日，今天我们关注 GitHub 热门榜上的 AI 编程代理工具，以及它们在浏览器操作、安全审计、长期记忆和本地语音生成方面的最新进展。
+
+日榜中，Chrome 现代 Web 指南连续两天出现，它能让编码代理及时掌握最新的 Web 开发实践。Codex Security 则提供命令行工具和开发工具包，用于查找、验证并修复安全漏洞，适合希望把安全检查纳入开发流程的团队。
+
+到了周榜，Agent Browser 面向 AI 代理提供浏览器自动化能力，让代理能够直接操作网页。Cloudflare 安全审计技能则支持多阶段安全审计，输出经过独立验证、便于机器读取的结果，并连续两天同时出现在周榜和月榜。
+
+月榜中，Claude Mem 专注于代理的跨会话记忆，可以记录代理在会话中的操作，经压缩后把相关上下文注入后续任务。VoiceStudio 是一款完全本地运行的开源语音工具，支持语音克隆、语音设计、视频配音、听写、转录和有声书制作。
+
+整体来看，热门项目正在围绕代理的实际工作环境不断补齐能力，让 AI 不只会写代码，也能更可靠地使用浏览器、保持长期上下文并参与完整的安全与内容生产流程。</description><enclosure url="https://aiurrefugee.github.io/dsh-github-trending/episodes/2026-11-13-70e8491f2a146347f1b6d423623d30fdd5ae606d239903de40c9ca2b96ff670a.mp3" length="1619700" type="audio/mpeg"/></item></channel></rss>
